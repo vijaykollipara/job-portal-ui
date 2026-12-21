@@ -197,7 +197,3 @@ Public routes: `/`, `/jobs`, `/jobs/:id`, `/companies`, `/companies/:id`, `/logi
 
 - Font Awesome + Lucide React for icons
 - react-toastify for notifications
-
-### CI
-
-`.github/workflows/` contains Claude Code workflows (`claude.yml` for `@claude` mentions, `claude-code-review.yml` for PR review). They need an Anthropic credential configured as a repository secret to run.
